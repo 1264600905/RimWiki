@@ -49,7 +49,16 @@
         "LoadFolders.xml",
         "LICENSE",
         "LICENSE-WikiRim.md",
-        "source\\RimWiki"
+        "source/RimWiki/Extensions",
+        "source/RimWiki/HelpTab",
+        "source/RimWiki/Integration",
+        "source/RimWiki/Properties",
+        "source/RimWiki/HelpTabMod.cs",
+        "source/RimWiki/ResourceBank.cs",
+        "source/RimWiki/RimWiki.csproj",
+        "source/RimWiki/RimWikiSettings.cs",
+        "source/RimWiki/WikiModFilterDialog.cs",
+        "source/RimWiki/WikiResearchInfo.cs"
     ],
     // 已在 sync_items 指定实际模组源码。此开关会额外同步整个 source/。
     "sync_source": false,
