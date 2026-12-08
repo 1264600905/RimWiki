@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWiki_CEStandardAmmo>Standard ammunition</RimWiki_CEStandardAmmo>
+  <RimWiki_CEAmmoWeapons>Compatible weapons ({0})</RimWiki_CEAmmoWeapons>
+  <RimWiki_CEAllAmmoWeapons>View all weapons</RimWiki_CEAllAmmoWeapons>
+  <RimWiki_CESearchWeapons>Search weapon names</RimWiki_CESearchWeapons>
+  <RimWiki_CEBaseArmor>Bar uses base armor: {0}</RimWiki_CEBaseArmor>
+  <RimWiki_CERangedSharp>Ranged sharp pen.</RimWiki_CERangedSharp>
+  <RimWiki_CERangedBlunt>Ranged blunt pen.</RimWiki_CERangedBlunt>
+  <RimWiki_CEMeleeSharp>Melee sharp pen.</RimWiki_CEMeleeSharp>
+  <RimWiki_CEMeleeBlunt>Melee blunt pen.</RimWiki_CEMeleeBlunt>
+</LanguageData>

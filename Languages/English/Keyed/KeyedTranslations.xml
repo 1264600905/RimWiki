@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BuildingHelpDatabase>Building Help Database</BuildingHelpDatabase>
+  <NoHelpDefs>No help found</NoHelpDefs>
+  <JumpToTopic>Click to jump to topic</JumpToTopic>
+  <MaxAmountOfHits>Limit reached (200)</MaxAmountOfHits>
+  <type>Type</type>
+  <range>Range</range>
+  <power>Power</power>
+  <minRange>Minimum range</minRange>
+  <warmupTime>Warmup time</warmupTime>
+  <cooldownTime>Cooldown time</cooldownTime>
+  <burstShotCount>Burst shot count</burstShotCount>
+  <ticksBetweenBurstShots>Ticks between burst shots</ticksBetweenBurstShots>
+  <armorPenetration>Armor penetration</armorPenetration>
+  <forcedMissRadius>Forced miss radius</forcedMissRadius>
+  <defaultProjectile>Default projectile</defaultProjectile>
+  <projectileDamage>Projectile damage</projectileDamage>
+  <projectileStoppingPower>Projectile stopping power</projectileStoppingPower>
+  <projectileExplosionRadius>Projectile explosion radius</projectileExplosionRadius>
+  <RimWiki_Title>RimWiki</RimWiki_Title>
+  <RimWiki_ContentTab>Contents</RimWiki_ContentTab>
+  <RimWiki_ResearchTab>Research</RimWiki_ResearchTab>
+  <RimWiki_ModFilter>Sources</RimWiki_ModFilter>
+  <RimWiki_StorageOther>Other</RimWiki_StorageOther>
+  <RimWiki_ViewAll>All content</RimWiki_ViewAll>
+  <RimWiki_HealthEstimate>Estimated health</RimWiki_HealthEstimate>
+  <RimWiki_ToggleFavorite>Toggle favorite: {0}</RimWiki_ToggleFavorite>
+  <RimWiki_DragProgressRow>Drag to reorder: {0}</RimWiki_DragProgressRow>
+  <RimWiki_ViewMeleeWeapons>Melee weapons</RimWiki_ViewMeleeWeapons>
+  <RimWiki_ViewRangedWeapons>Ranged weapons</RimWiki_ViewRangedWeapons>
+  <RimWiki_StorageTurrets>Turrets</RimWiki_StorageTurrets>
+  <RimWiki_StorageTurretGuns>Turret guns</RimWiki_StorageTurretGuns>
+  <RimWiki_OtherUnits>Other units</RimWiki_OtherUnits>
+  <RimWiki_Entities>Entities</RimWiki_Entities>
+  <RimWiki_ViewApparel>Apparel</RimWiki_ViewApparel>
+  <RimWiki_ViewGenes>Genes</RimWiki_ViewGenes>
+  <RimWiki_ExpandAll>Expand all</RimWiki_ExpandAll>
+  <RimWiki_CollapseAll>Collapse all</RimWiki_CollapseAll>
+  <RimWiki_SelectedMods>Mods {0}/{1}</RimWiki_SelectedMods>
+  <RimWiki_ModFilterTitle>Content sources</RimWiki_ModFilterTitle>
+  <RimWiki_SelectAll>Select all</RimWiki_SelectAll>
+  <RimWiki_ClearAll>Clear</RimWiki_ClearAll>
+  <RimWiki_OnlyUnlocked>Researched only</RimWiki_OnlyUnlocked>
+  <RimWiki_ResearchUnlocked>Researched</RimWiki_ResearchUnlocked>
+  <RimWiki_ResearchLocked>Research needed</RimWiki_ResearchLocked>
+  <RimWiki_ResearchMissing>Missing research: {0}</RimWiki_ResearchMissing>
+  <RimWiki_AddResearch>Start research</RimWiki_AddResearch>
+  <RimWiki_TechprintRequirement>Techprints applied: {0}/{1}</RimWiki_TechprintRequirement>
+  <RimWiki_TechprintRequirementUnknown>Requires techprint ×{0}</RimWiki_TechprintRequirementUnknown>
+  <RimWiki_TechprintLinkTitle>Linked techprint</RimWiki_TechprintLinkTitle>
+  <RimWiki_TechprintLinkResearch>Research project</RimWiki_TechprintLinkResearch>
+  <RimWiki_TechprintLinkTechprint>Techprint</RimWiki_TechprintLinkTechprint>
+  <RimWiki_SourceMod>Source mod: {0}</RimWiki_SourceMod>
+  <RimWiki_CopyDefInfo>Copy name, DefName, DefType, and source mod</RimWiki_CopyDefInfo>
+  <RimWiki_DefInfoCopied>Name, DefName, DefType, and source mod copied</RimWiki_DefInfoCopied>
+  <RimWiki_OtherItems>Other items</RimWiki_OtherItems>
+  <RimWiki_AverageRangedDps>Avg. ranged DPS</RimWiki_AverageRangedDps>
+  <RimWiki_AverageMeleeDps>Avg. melee DPS</RimWiki_AverageMeleeDps>
+  <RimWiki_DpsAtRange>{0} (optimal range {1})</RimWiki_DpsAtRange>
+  <RimWiki_DrugEffects>Drug effects</RimWiki_DrugEffects>
+  <RimWiki_Severity>Severity</RimWiki_Severity>
+  <RimWiki_IngredientRequirements>Ingredients</RimWiki_IngredientRequirements>
+  <RimWiki_MaterialPreview>Material</RimWiki_MaterialPreview>
+  <RimWiki_Material>Material: {0}</RimWiki_Material>
+  <RimWiki_DefaultMaterial>Default material</RimWiki_DefaultMaterial>
+  <RimWiki_Quality>Quality: {0}</RimWiki_Quality>
+  <RimWiki_PreviewStats>Preview stats</RimWiki_PreviewStats>
+  <RimWiki_FoodMood>Mood</RimWiki_FoodMood>
+  <RimWiki_ComfortTemperature>Comfort temp.</RimWiki_ComfortTemperature>
+  <RimWiki_GrowableTemperature>Growth range (outer)</RimWiki_GrowableTemperature>
+  <RimWiki_OptimalTemperature>Optimal range (inner)</RimWiki_OptimalTemperature>
+  <RimWiki_Genes>Genes</RimWiki_Genes>
+  <RimWiki_RaceGenes>Xenotype genes</RimWiki_RaceGenes>
+  <RimWiki_ArchiteGenes>Archite genes</RimWiki_ArchiteGenes>
+  <RimWiki_NormalGenes>Normal genes</RimWiki_NormalGenes>
+  <RimWiki_GeneCollection>Gene collection</RimWiki_GeneCollection>
+  <RimWiki_GeneCollectionDescription>All genes from the selected content sources, arranged by group. Click a gene to view its description and effects.</RimWiki_GeneCollectionDescription>
+  <RimWiki_GeneComplexity>Complexity</RimWiki_GeneComplexity>
+  <RimWiki_GeneMetabolism>Metabolism</RimWiki_GeneMetabolism>
+  <RimWiki_Traits>Traits</RimWiki_Traits>
+  <RimWiki_Skills>Abilities</RimWiki_Skills>
+  <RimWiki_SkillAbilities>Abilities (AbilityDef)</RimWiki_SkillAbilities>
+  <RimWiki_ActionAbilities>Action abilities</RimWiki_ActionAbilities>
+  <RimWiki_ActionDetails>Action details</RimWiki_ActionDetails>
+  <RimWiki_ActionType>Action type</RimWiki_ActionType>
+  <RimWiki_ActionRequiresLineOfSight>Line of sight required</RimWiki_ActionRequiresLineOfSight>
+  <RimWiki_ActionSpawn>Spawned thing</RimWiki_ActionSpawn>
+  <RimWiki_ActionCharges>Maximum uses</RimWiki_ActionCharges>
+  <RimWiki_ActionDestroyOnEmpty>Destroyed when empty</RimWiki_ActionDestroyOnEmpty>
+  <RimWiki_ActionCurrentCharges>Remaining {0}/{1}</RimWiki_ActionCurrentCharges>
+  <RimWiki_ActionRemaining>Charges left</RimWiki_ActionRemaining>
+  <RimWiki_ActionUseRules>Use rules</RimWiki_ActionUseRules>
+  <RimWiki_ActionAmmo>Refill material</RimWiki_ActionAmmo>
+  <RimWiki_ActionPerUse>Consumed per use</RimWiki_ActionPerUse>
+  <RimWiki_ActionRefill>Consumed to refill</RimWiki_ActionRefill>
+  <RimWiki_ActionReloadTime>Base refill time</RimWiki_ActionReloadTime>
+  <RimWiki_ActionAutoReplenish>Refills after cooldown</RimWiki_ActionAutoReplenish>
+  <RimWiki_ActionBurstInterval>Burst interval</RimWiki_ActionBurstInterval>
+  <RimWiki_ActionManualOnly>Manual only</RimWiki_ActionManualOnly>
+  <RimWiki_ActionDeployment>Deployment</RimWiki_ActionDeployment>
+  <RimWiki_ActionNearWearer>Near wearer</RimWiki_ActionNearWearer>
+  <RimWiki_ActionBrainDamageChance>Brain damage chance</RimWiki_ActionBrainDamageChance>
+  <RimWiki_ActionSource>Source equipment</RimWiki_ActionSource>
+  <RimWiki_ActionJump>Jump</RimWiki_ActionJump>
+  <RimWiki_ActionShield>Shield deployment</RimWiki_ActionShield>
+  <RimWiki_ActionTargetEffect>Target effect</RimWiki_ActionTargetEffect>
+  <RimWiki_ActionProjectile>Launch projectile</RimWiki_ActionProjectile>
+  <RimWiki_ActionGeneric>Special action</RimWiki_ActionGeneric>
+  <RimWiki_ActionUnnamed>Action {0} (entry {1})</RimWiki_ActionUnnamed>
+  <RimWiki_ActionSpawnNamed>Spawn {0}</RimWiki_ActionSpawnNamed>
+  <RimWiki_GenderedLabels>Gendered labels</RimWiki_GenderedLabels>
+  <RimWiki_Abilities>Abilities</RimWiki_Abilities>
+  <RimWiki_AbilitySources>Associated sources</RimWiki_AbilitySources>
+  <RimWiki_NavigateBack>Back (up to 20 recent pages)</RimWiki_NavigateBack>
+  <RimWiki_NavigateForward>Forward</RimWiki_NavigateForward>
+  <RimWiki_PageFavorites>Favorites</RimWiki_PageFavorites>
+  <RimWiki_TogglePageFavorite>Toggle page favorite: {0}</RimWiki_TogglePageFavorite>
+  <RimWiki_AbilitySourceWeapons>Weapons</RimWiki_AbilitySourceWeapons>
+  <RimWiki_AbilitySourceApparel>Apparel</RimWiki_AbilitySourceApparel>
+  <RimWiki_AbilitySourcePawnKinds>Pawn kinds</RimWiki_AbilitySourcePawnKinds>
+  <RimWiki_AbilitySourceGenes>Genes</RimWiki_AbilitySourceGenes>
+  <RimWiki_AbilitySourceNeurotrainers>Neurotrainers</RimWiki_AbilitySourceNeurotrainers>
+  <RimWiki_TraitExample>Example: {0}</RimWiki_TraitExample>
+  <RimWiki_UncategorizedGenes>Uncategorized</RimWiki_UncategorizedGenes>
+  <RimWiki_PainOffset>Pain offset</RimWiki_PainOffset>
+  <RimWiki_PainFactor>Pain factor</RimWiki_PainFactor>
+  <RimWiki_HungerRate>Hunger rate factor</RimWiki_HungerRate>
+  <RimWiki_EnabledNeeds>Enabled needs</RimWiki_EnabledNeeds>
+  <RimWiki_DisabledNeeds>Disabled needs</RimWiki_DisabledNeeds>
+  <RimWiki_ForcedMentalState>Forced mental state</RimWiki_ForcedMentalState>
+  <RimWiki_Place>Place building</RimWiki_Place>
+  <RimWiki_AddProductionBill>Add production bill</RimWiki_AddProductionBill>
+  <RimWiki_ProductionBillAdded>Added {0} to {1}</RimWiki_ProductionBillAdded>
+  <RimWiki_Addiction>Addiction</RimWiki_Addiction>
+  <RimWiki_ImplantParts>Implant sites</RimWiki_ImplantParts>
+  <RimWiki_CombatPower>Combat power</RimWiki_CombatPower>
+  <RimWiki_AbilityRequirements>Requirements &amp; costs</RimWiki_AbilityRequirements>
+  <RimWiki_AbilityCasting>Casting &amp; targets</RimWiki_AbilityCasting>
+  <RimWiki_AbilityCooldowns>Cooldown and charges</RimWiki_AbilityCooldowns>
+  <RimWiki_AbilityEffects>Effects</RimWiki_AbilityEffects>
+  <RimWiki_PsycastPath>Psycast path</RimWiki_PsycastPath>
+  <RimWiki_PsycastLevel>Required level</RimWiki_PsycastLevel>
+  <RimWiki_PsycastPrerequisite>Prerequisite psycast</RimWiki_PsycastPrerequisite>
+  <RimWiki_RequiredTrait>Required trait</RimWiki_RequiredTrait>
+  <RimWiki_TargetThing>Object</RimWiki_TargetThing>
+  <RimWiki_TargetPawn>Pawn</RimWiki_TargetPawn>
+  <RimWiki_TargetHumanlike>Humanlike</RimWiki_TargetHumanlike>
+  <RimWiki_RandomTarget>Random target</RimWiki_RandomTarget>
+  <RimWiki_TargetCount>Number of targets</RimWiki_TargetCount>
+  <RimWiki_EffectPower>Base effect power</RimWiki_EffectPower>
+  <RimWiki_AbilityEffectIndex>Effect {0}</RimWiki_AbilityEffectIndex>
+  <RimWiki_RequiredPsylink>Psylink level</RimWiki_RequiredPsylink>
+  <RimWiki_RequiredMeme>Required meme</RimWiki_RequiredMeme>
+  <RimWiki_CasterRequirement>Caster requirement</RimWiki_CasterRequirement>
+  <RimWiki_CapableOfViolence>Capable of violence</RimWiki_CapableOfViolence>
+  <RimWiki_PsyfocusCost>Psyfocus cost</RimWiki_PsyfocusCost>
+  <RimWiki_NeuralHeat>Neural heat</RimWiki_NeuralHeat>
+  <RimWiki_CastTime>Casting time</RimWiki_CastTime>
+  <RimWiki_Range>Range</RimWiki_Range>
+  <RimWiki_MinRange>Minimum range</RimWiki_MinRange>
+  <RimWiki_Targets>Targets</RimWiki_Targets>
+  <RimWiki_LineOfSight>Requires line of sight</RimWiki_LineOfSight>
+  <RimWiki_NoTarget>No target required</RimWiki_NoTarget>
+  <RimWiki_WorldCell>World map tile</RimWiki_WorldCell>
+  <RimWiki_TargetMechs>Mechanoids</RimWiki_TargetMechs>
+  <RimWiki_TargetEntities>Entities</RimWiki_TargetEntities>
+  <RimWiki_TargetSubhumans>Subhumans</RimWiki_TargetSubhumans>
+  <RimWiki_TargetBuildings>Buildings</RimWiki_TargetBuildings>
+  <RimWiki_TargetItems>Items</RimWiki_TargetItems>
+  <RimWiki_TargetPlants>Plants</RimWiki_TargetPlants>
+  <RimWiki_TargetCorpses>Corpses</RimWiki_TargetCorpses>
+  <RimWiki_TargetFires>Fires</RimWiki_TargetFires>
+  <RimWiki_TargetRestrictions>Target restrictions</RimWiki_TargetRestrictions>
+  <RimWiki_OnlyPsychicSensitive>Psychic-sensitive only</RimWiki_OnlyPsychicSensitive>
+  <RimWiki_OnlyDowned>Downed targets only</RimWiki_OnlyDowned>
+  <RimWiki_NoDowned>Excludes downed targets</RimWiki_NoDowned>
+  <RimWiki_OnlyColonists>Colonists only</RimWiki_OnlyColonists>
+  <RimWiki_OnlyPrisoners>Colony prisoners only</RimWiki_OnlyPrisoners>
+  <RimWiki_ColonistsPrisoners>Colonists or prisoners</RimWiki_ColonistsPrisoners>
+  <RimWiki_ColonistsPrisonersSlaves>Colonists/prisoners/slaves</RimWiki_ColonistsPrisonersSlaves>
+  <RimWiki_OnlyControlled>Controlled pawns only</RimWiki_OnlyControlled>
+  <RimWiki_OnlyFlammable>Flammable targets only</RimWiki_OnlyFlammable>
+  <RimWiki_OnlyDamaged>Damaged targets only</RimWiki_OnlyDamaged>
+  <RimWiki_OnlyRepairableMechs>Repairable mechs only</RimWiki_OnlyRepairableMechs>
+  <RimWiki_OnlyDoors>Doors only</RimWiki_OnlyDoors>
+  <RimWiki_NoDoors>Excludes doors</RimWiki_NoDoors>
+  <RimWiki_OnlyCorpses>Corpses only</RimWiki_OnlyCorpses>
+  <RimWiki_NoHostiles>Excludes hostile factions</RimWiki_NoHostiles>
+  <RimWiki_SameIdeology>Same ideology</RimWiki_SameIdeology>
+  <RimWiki_OnlyAnima>Anima trees only</RimWiki_OnlyAnima>
+  <RimWiki_NoBloodfeeders>Excludes bloodfeeders</RimWiki_NoBloodfeeders>
+  <RimWiki_CustomTargetRule>Custom target rules</RimWiki_CustomTargetRule>
+  <RimWiki_AoeRadius>Effect radius</RimWiki_AoeRadius>
+  <RimWiki_BaseDuration>Base duration</RimWiki_BaseDuration>
+  <RimWiki_BaseValues>Base values</RimWiki_BaseValues>
+  <RimWiki_BaseValuesHint>Final values can depend on the caster, target or random range.</RimWiki_BaseValuesHint>
+  <RimWiki_Cooldown>Cooldown</RimWiki_Cooldown>
+  <RimWiki_WeaponTiming>Warmup / cooldown</RimWiki_WeaponTiming>
+  <RimWiki_DefaultModeTimingTip>Default firing mode\nWarmup (left) {0}\nCooldown (right) {1}</RimWiki_DefaultModeTimingTip>
+  <RimWiki_WeaponTimingUnknown>Unknown</RimWiki_WeaponTimingUnknown>
+  <RimWiki_CooldownRule>Cooldown rule</RimWiki_CooldownRule>
+  <RimWiki_ExternalCooldown>Handled by external logic</RimWiki_ExternalCooldown>
+  <RimWiki_SharedCooldown>Shared cooldown group</RimWiki_SharedCooldown>
+  <RimWiki_CooldownPerCharge>Cooldown per charge</RimWiki_CooldownPerCharge>
+  <RimWiki_CooldownAfterCharges>Cooldown after depletion</RimWiki_CooldownAfterCharges>
+  <RimWiki_Charges>Charges</RimWiki_Charges>
+  <RimWiki_Effect>Effect information</RimWiki_Effect>
+  <RimWiki_EffectRestrictions>Effect restrictions</RimWiki_EffectRestrictions>
+  <RimWiki_ExcludesMechs>Does not affect mechanoids</RimWiki_ExcludesMechs>
+  <RimWiki_ExcludesBosses>Does not affect bosses</RimWiki_ExcludesBosses>
+  <RimWiki_EffectRules>Effect rules</RimWiki_EffectRules>
+  <RimWiki_PsychicEffect>Psychic effect</RimWiki_PsychicEffect>
+  <RimWiki_EffectDuration>Effect duration</RimWiki_EffectDuration>
+  <RimWiki_DurationMultiplier>Target duration stat</RimWiki_DurationMultiplier>
+  <RimWiki_GivesHediff>Applies health condition</RimWiki_GivesHediff>
+  <RimWiki_SelectedTarget>Selected target</RimWiki_SelectedTarget>
+  <RimWiki_EffectLocation>Affected body part</RimWiki_EffectLocation>
+  <RimWiki_Brain>Brain</RimWiki_Brain>
+  <RimWiki_IgnoreSelf>Excludes the caster</RimWiki_IgnoreSelf>
+  <RimWiki_ReplaceExisting>Replaces existing condition</RimWiki_ReplaceExisting>
+  <RimWiki_EffectDescription>Effect description</RimWiki_EffectDescription>
+  <RimWiki_HediffStage>Condition stage</RimWiki_HediffStage>
+  <RimWiki_SeverityDependent>Base values change with severity or other stat multipliers.</RimWiki_SeverityDependent>
+  <RimWiki_DamageType>Damage type</RimWiki_DamageType>
+  <RimWiki_ExplosionDamage>Explosion damage</RimWiki_ExplosionDamage>
+  <RimWiki_ExplosionRadius>Explosion radius</RimWiki_ExplosionRadius>
+  <RimWiki_DamageFalloff>Damage drops with range</RimWiki_DamageFalloff>
+  <RimWiki_FireChance>Chance to start fire</RimWiki_FireChance>
+  <RimWiki_Projectile>Projectile</RimWiki_Projectile>
+  <RimWiki_BaseDamage>Base damage</RimWiki_BaseDamage>
+  <RimWiki_ExtraDamage>Extra damage</RimWiki_ExtraDamage>
+  <RimWiki_Spawn>Spawns</RimWiki_Spawn>
+  <RimWiki_MentalState>Applies mental state</RimWiki_MentalState>
+  <RimWiki_MechMentalState>Mental state for mechanoids</RimWiki_MechMentalState>
+  <RimWiki_RandomHediff>Random health condition</RimWiki_RandomHediff>
+  <RimWiki_Prerequisites>Prerequisite research</RimWiki_Prerequisites>
+  <RimWiki_ResearchRoute>Alternative unlock route {0} (all listed projects required)</RimWiki_ResearchRoute>
+  <RimWiki_HiddenPrerequisite>Hidden prerequisite</RimWiki_HiddenPrerequisite>
+  <RimWiki_Completed>Completed</RimWiki_Completed>
+  <RimWiki_NotCompleted>Not completed</RimWiki_NotCompleted>
+  <RimWiki_StatusUnknown>Status unavailable</RimWiki_StatusUnknown>
+  <RimWiki_ContextDependent>Depends on the caster or target</RimWiki_ContextDependent>
+  <RimWiki_ProgressRatio>Current magnitude: {0}% of the base maximum.</RimWiki_ProgressRatio>
+  <RimWiki_ProgressTubeBadge>X{0}</RimWiki_ProgressTubeBadge>
+  <RimWiki_ProgressOverflowHint>Using X{0}, with a full scale of {1}% of the base maximum. Each cell equals the entire previous scale: X1=100%, X2=500%, X3=2500%, X4=12500%, X5=62500%. Display is capped at X5; values above it keep the bar full and retain their actual number. The previous scale retains its original color underneath. Negative values stay red.</RimWiki_ProgressOverflowHint>
+  <RimWiki_OpenSelectedThing>View this item in RimWiki</RimWiki_OpenSelectedThing>
+  <RimWiki_CurrentWeaponTraits>Current weapon traits</RimWiki_CurrentWeaponTraits>
+  <RimWiki_NoCurrentWeaponTraits>This weapon currently has no traits.</RimWiki_NoCurrentWeaponTraits>
+  <RimWiki_AllWeaponTraits>All possible weapon traits</RimWiki_AllWeaponTraits>
+  <RimWiki_WeaponTraitsTextOnly>Traits below are descriptions only and are excluded from Wiki DPS, stats and bars. They are not all present on one weapon.</RimWiki_WeaponTraitsTextOnly>
+  <RimWiki_ThingUnavailable>The source item is no longer available. Returned to the general Wiki entry.</RimWiki_ThingUnavailable>
+  <RimWiki_MaterialLabel>Material</RimWiki_MaterialLabel>
+  <RimWiki_QualityLabel>Quality</RimWiki_QualityLabel>
+  <RimWiki_Core>Core</RimWiki_Core>
+  <RimWiki_Sentient>Sentient</RimWiki_Sentient>
+  <RimWiki_CopyDefInfoFormat>Name: {0}\nDefName: {1}\nDefType: {2}\nMod: {3}</RimWiki_CopyDefInfoFormat>
+  <RimWiki_AllowsBuilding>Allows building {0}</RimWiki_AllowsBuilding>
+  <RimWiki_AllowsCrafting>Allows crafting {0}</RimWiki_AllowsCrafting>
+  <RimWiki_AllowsSowing>Allows sowing {0} in {1}</RimWiki_AllowsSowing>
+</LanguageData>

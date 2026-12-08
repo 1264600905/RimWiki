@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWiki_CEStandardAmmo>標準彈藥</RimWiki_CEStandardAmmo>
+  <RimWiki_CEAmmoWeapons>適用武器（{0}）</RimWiki_CEAmmoWeapons>
+  <RimWiki_CEAllAmmoWeapons>查看全部武器</RimWiki_CEAllAmmoWeapons>
+  <RimWiki_CESearchWeapons>搜索武器名稱</RimWiki_CESearchWeapons>
+  <RimWiki_CEBaseArmor>進度條采用基礎抗性：{0}</RimWiki_CEBaseArmor>
+  <RimWiki_CERangedSharp>遠距銳器穿透</RimWiki_CERangedSharp>
+  <RimWiki_CERangedBlunt>遠距鈍器穿透</RimWiki_CERangedBlunt>
+  <RimWiki_CEMeleeSharp>近戰銳器穿透</RimWiki_CEMeleeSharp>
+  <RimWiki_CEMeleeBlunt>近戰鈍器穿透</RimWiki_CEMeleeBlunt>
+</LanguageData>

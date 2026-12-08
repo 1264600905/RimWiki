@@ -1,0 +1,115 @@
+[h1][b]RimWiki (边缘百科)[/b][/h1]
+
+[b]Summary[/b]
+Open [b]RimWiki[/b] from the bottom bar to look up content from RimWorld and your enabled mods while you play. The left pane holds the search box and category tree. The right pane shows the selected entry, its source, and links to related entries. You can start with a workbench, open one of its recipes, then follow the ingredients or research requirements from there. When the entry has an [b]i[/b] button in the upper right, it opens RimWorld's standard info card.
+
+RimWiki builds on WikiRim (Continued)'s catalog, linked entries, and research shortcut. This version adds more ways to find and revisit entries, lets you go from a lookup to placing a blueprint or adding a bill, and expands what you can look up about equipment, genes, and abilities.
+
+[b]Eight interface languages[/b]
+English, Simplified Chinese, Traditional Chinese, French, German, Korean, Russian, and Spanish.
+
+[h2][b]What changed[/b][/h2]
+
+[b]Search and navigation[/b]
+[list]
+[*][b]Narrow the catalog.[/b] Search by name, or type full pinyin or pinyin initials for Chinese names. Use the source selector to show entries from specific mods. Dedicated views let you browse melee weapons, ranged weapons, apparel, or genes on their own.
+[*][b]Follow links and get back to where you were.[/b] The arrows at the top move back and forward through entries and restore the filters and scroll positions you had on those pages. Add entries to Favorites to find them again from the left pane.
+[*][b]Open an entry from the map.[/b] Select a single item, building, or unit that has a wiki entry and click the book beside the inspection panel's info button. Use this shortcut on a supported unique or persona weapon to see the traits on that particular weapon. Its catalog entry also lists the possible traits.
+[/list]
+
+[img]Screenshot placeholder: source selector, favorites in the category tree, and a linked entry in the details pane[/img]
+
+[b]Research, construction, and crafting[/b]
+[list]
+[*][b]See what's keeping an item locked.[/b] Item and recipe entries show their research status. Follow links to the prerequisite projects, check how many required techprints your colony has applied, or use [b]Researched only[/b] to narrow the catalog. When a project is available, you can start it from the wiki.
+[*][b]Place a blueprint from the building page.[/b] Check the construction cost first. If the building can be placed on the current map, [b]Place building[/b] returns you to the map with the placement tool selected.
+[*][b]Send a recipe to a workbench.[/b] Check the ingredients and workbenches on a recipe page. If the recipe is unlocked and an eligible workbench is available on the current map, [b]Add production bill[/b] adds the bill and takes you to that workbench.
+[/list]
+
+[img]Screenshot placeholder: a recipe's ingredients, linked research requirements, and Add production bill button[/img]
+
+[b]Equipment previews and new reference pages[/b]
+[list]
+[*][b]Check material and quality before crafting.[/b] Change either option where the equipment supports it. Apparel pages update stats such as protection and cold or heat insulation. Weapon pages show values such as damage and armor penetration. Ranged weapon pages also show aim time and cooldown for the default firing mode. You can reorder stat rows and mark the ones you check most often as favorites.
+[*][b]Look up genes, xenotypes, and traits.[/b] With Biotech enabled, open the Gene Collection to browse genes by group and inspect their effects. Xenotype pages link to their component genes. Trait entries can also be browsed by source mod.
+[*][b]Find out where an ability comes from.[/b] Follow links between abilities and their sources, such as weapons, apparel, units, genes, or psytrainers. Ability pages show available details about targeting, costs, cooldowns, and effects. Look up supported equipment actions, such as a weapon's special attack or an item's deployment action, from the equipment page.
+[/list]
+
+[b]Compatibility[/b]
+[list]
+[*]Supports RimWorld 1.7 and requires Harmony. Gene and xenotype pages appear when Biotech is enabled.
+[*][b]Combat Extended.[/b] Shows the relevant penetration and armor units and links weapons to their standard ammunition. Ammunition entries list compatible weapons.
+[*][b]Vanilla Psycasts Expanded.[/b] Adds reference pages for psycast paths, prerequisites, psyfocus costs, and neural heat, with links to associated psytrainers where available.
+[*][b]RimHUD.[/b] The inspection panel can show the wiki shortcut for supported units. RimWiki loads after RimHUD.
+[*]WikiRim (Continued) and RimWiki are incompatible. Enable one at a time.
+[/list]
+
+[b]Credits and project history[/b]
+Thank you to Mlie for maintaining WikiRim (Continued), to Neronix17 for creating WikiRim, and to Fluffy for creating HelpTab. Thanks also to Skyarkhangel and NotFood for updating HelpTab for A16 and A17.
+
+RimWiki is maintained by trigger and released under the MIT License, the same license as the WikiRim (Continued) source repository.
+[list]
+[*][url=https://github.com/1264600905/RimWiki]RimWiki source code and issue tracker[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2198532017]Mlie's WikiRim (Continued) on Steam Workshop[/url] · [url=https://github.com/emipa606/WikiRim]Upstream source[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1834856478]Neronix17's original WikiRim Workshop link[/url]
+[*][url=https://github.com/notfood/RimWorld-HelpTab]HelpTab A17 source archive and original credits[/url]
+[/list]
+
+------
+
+[h1][b]RimWiki (边缘百科)[/b][/h1]
+
+[b]简介[/b]
+游玩时点开底栏的「百科」，就能查阅原版和当前启用模组中的内容。左边是搜索框和可展开的分类目录，右边显示所选条目的详情、来源和关联内容。比如从工作台点进配方，再顺着配方查材料和前置研究。条目右上角有 [b]i[/b] 按钮时，点击即可打开原版信息卡。
+
+边缘百科继承了 WikiRim (Continued) 的分类目录、条目互链和研究入口。这一版改进了查找和浏览，新增了从百科放置建筑蓝图、添加制作单的操作，也扩充了装备、基因和能力能查到的信息。
+
+[b]支持八种界面语言[/b]
+简体中文、繁体中文、英语、法语、德语、韩语、俄语和西班牙语。
+
+[h2][b]主要改动与新增功能[/b][/h2]
+
+[b]更容易找到条目，也能回到刚才查过的地方[/b]
+[list]
+[*][b]按需要缩小范围。[/b] 在左栏输入名称、全拼或拼音首字母。顶部「来源」可以只看指定模组的条目，也可以切换到近战武器、远程武器、衣物或基因视图。
+[*][b]浏览关联条目后还能原路返回。[/b] 用顶部的后退、前进按钮回看条目，同时恢复当时的筛选和滚动位置。常查的页面可以加入左栏的「收藏」。
+[*][b]从地图直接打开百科。[/b] 单独选中有条目的物品、建筑或单位，点击检查面板中信息按钮旁的书本图标。对支持的独特武器或人格武器，可以在这里看手上这把武器实际带了哪些特性，也能在普通条目里查它可能出现的特性。
+[/list]
+
+[img]图片展示：顶部来源筛选、左栏收藏，以及右栏可点击的关联条目[/img]
+
+[b]从查研究到放置建筑、安排制作[/b]
+[list]
+[*][b]先查还缺哪项研究。[/b] 物品和配方页会显示研究状态。可以点进前置项目，查看需要的科研蓝图已经应用了几份，也可以勾选「仅已研究」缩小查询范围。条件满足时，可以在百科里开始研究。
+[*][b]看完造价就能放蓝图。[/b] 在建筑页确认所需材料。当前地图允许建造时，点「放置建筑」会回到地图并选中放置工具，由你决定蓝图摆在哪里。
+[*][b]从配方页添加制作单。[/b] 查好材料和工作台后，如果配方已解锁，且当前地图上有符合条件的工作台，点「添加制作单」就会创建制作单并跳到对应工作台。
+[/list]
+
+[img]图片展示：配方的材料、可跳转的前置研究，以及添加制作单按钮[/img]
+
+[b]装备属性预览，以及新增的基因和能力条目[/b]
+[list]
+[*][b]做装备前先看材质与品质的影响。[/b] 在支持的条目里切换材质或品质，观察衣物防护、隔寒和隔热，或武器伤害、护甲穿透等数值的变化。远程武器还会列出默认射击模式的瞄准和冷却时间。常看的属性可以收藏，属性行也可以拖动排序。
+[*][b]查基因、人种和特性。[/b] 启用 Biotech 后，可以在「基因总览」按组浏览基因，点开查看效果，也可以从人种页点进它包含的基因。特性条目可以按来源模组浏览。
+[*][b]查一个能力从哪来、怎么用。[/b] 能力页和武器、衣物、单位、基因或心灵训练器等来源互相链接。点进能力查看已收录的目标、消耗、冷却和效果，也可以从装备页点开它提供的特殊攻击或部署等行动。
+[/list]
+
+[b]兼容性与前置[/b]
+[list]
+[*]支持 RimWorld 1.7，需要 Harmony。启用 Biotech 后显示基因和人种条目。
+[*][b]Combat Extended。[/b] 按其单位显示相关的武器穿深和护甲属性。可从武器点进默认弹药，再从弹药页查看能用它的武器。
+[*][b]Vanilla Psycasts Expanded。[/b] 查阅灵能所属路径、前置条件、心灵熵和灵能消耗。有对应的心灵训练器时，可以在关联条目之间跳转。
+[*][b]RimHUD。[/b] 有百科条目的单位可从检查面板直达百科。边缘百科排在 RimHUD 之后加载。
+[*]与 WikiRim (Continued) 不兼容，请择一启用。
+[/list]
+
+[b]致谢与项目来源[/b]
+感谢 Mlie 持续维护 WikiRim (Continued)，感谢 Neronix17 创作 WikiRim，也感谢 Fluffy 创作最早的 HelpTab，以及 Skyarkhangel 和 NotFood 分别为 HelpTab 更新 A16 和 A17 版本。
+
+边缘百科由白金trigger维护，采用与 WikiRim (Continued) 源码仓库相同的 MIT 许可证。
+[list]
+[*][url=https://github.com/1264600905/RimWiki]边缘百科源码与问题反馈[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2198532017]Mlie 维护的 WikiRim (Continued) 工坊页[/url] · [url=https://github.com/emipa606/WikiRim]上游源码[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1834856478]Neronix17 的 WikiRim 原始工坊链接[/url]
+[*][url=https://github.com/notfood/RimWorld-HelpTab]HelpTab A17 源码存档及原始致谢[/url]
+[/list]

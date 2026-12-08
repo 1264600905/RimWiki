@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MainButtonDef Class="RimWiki.MainButton_RimWikiDef">
+    <defName>RimWiki</defName>
+    <label>RimWiki</label>
+    <description>Browse information about loaded content.</description>
+    <tabWindowClass>RimWiki.MainTabWindow_RimWiki</tabWindowClass>
+    <order>490</order>
+    <windowSize>(960,700)</windowSize>
+    <listWidth>200</listWidth>
+    <pauseGame>false</pauseGame>
+    <minimized>True</minimized>
+    <iconPath>UI/Buttons/MainButtons/IconRimWiki</iconPath>
+  </MainButtonDef>
+</Defs>

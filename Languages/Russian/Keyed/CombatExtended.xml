@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWiki_CEStandardAmmo>Стандартные боеприпасы</RimWiki_CEStandardAmmo>
+  <RimWiki_CEAmmoWeapons>Совместимое оружие ({0})</RimWiki_CEAmmoWeapons>
+  <RimWiki_CEAllAmmoWeapons>Показать всё оружие</RimWiki_CEAllAmmoWeapons>
+  <RimWiki_CESearchWeapons>Поиск по названию оружия</RimWiki_CESearchWeapons>
+  <RimWiki_CEBaseArmor>Шкала использует базовую броню: {0}</RimWiki_CEBaseArmor>
+  <RimWiki_CERangedSharp>Дальнее острое пробитие</RimWiki_CERangedSharp>
+  <RimWiki_CERangedBlunt>Дальнее тупое пробитие</RimWiki_CERangedBlunt>
+  <RimWiki_CEMeleeSharp>Ближнее острое пробитие</RimWiki_CEMeleeSharp>
+  <RimWiki_CEMeleeBlunt>Ближнее тупое пробитие</RimWiki_CEMeleeBlunt>
+</LanguageData>

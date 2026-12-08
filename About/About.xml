@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>边缘百科</name>
+  <author>白金trigger, Mlie, Neronix17</author>
+  <url>https://github.com/1264600905/RimWiki</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <packageId>trigger.RimWiki</packageId>
+  <incompatibleWith>
+    <li>Mlie.WikiRim</li>
+  </incompatibleWith>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Jaxe.RimHUD</li>
+  </loadAfter>
+  <description>
+[h1][b]RimWiki (边缘百科)[/b][/h1]
+
+[b]Summary[/b]
+Open RimWiki from the bottom bar to browse a linked catalog of content from RimWorld and your enabled mods. Start with a building, an item, or a research project and follow its links to find out what you need to build it, how to make it, or what it unlocks.
+
+[b]Eight interface languages[/b]
+English, Simplified Chinese, Traditional Chinese, French, German, Korean, Russian, and Spanish.
+
+[h2][b]Features[/b][/h2]
+
+[b]Browse the catalog[/b]
+[list]
+[*]The left pane holds the search box and collapsible categories for items, buildings, recipes, research, terrain, and wildlife. Select an entry to see its source and details on the right. On pages with an [b]i[/b] button in the upper right, click it to open RimWorld's standard info card.
+[*]Follow a link in the details to open that entry. For example, open a workbench to see its recipes, then open a recipe to see its ingredients and products. Use the back and forward arrows at the top to retrace your steps, or add entries to Favorites.
+[*]Search by name or by full pinyin or initials for Chinese names. Use Sources to narrow the catalog to selected mods, or switch to a view for melee weapons, ranged weapons, apparel, or genes.
+[*]For a quick lookup on the map, select an item, building, or character that has an entry and click the book icon beside the inspection panel's info button.
+[/list]
+
+[img]Screenshot placeholder: category tree on the left, a workbench entry with recipe links and the info button on the right[/img]
+
+[b]Research, build, and craft[/b]
+[list]
+[*]Search for a project under Research, or follow a research link from the item you want to unlock. Check prerequisites, any required techprints, and the buildings or recipes the project unlocks. When a project is available, you can start it from that page.
+[*]Open a building entry to check its construction cost. When it can be built on the current map, click [b]Place building[/b] to return to the map and choose where to put the blueprint.
+[*]Open a recipe to check the ingredients and which workbenches can make it. When the recipe is unlocked and a suitable workbench is available on the current map, click [b]Add production bill[/b] to add the bill and jump to that workbench.
+[/list]
+
+[img]Screenshot placeholder: a recipe with ingredients, research requirements, and the production button[/img]
+
+[b]Check equipment, genes, and abilities[/b]
+[list]
+[*]Before making gear, change the material or quality on entries that offer those options. The preview updates stats such as apparel insulation and protection or weapon damage and attack timing.
+[*]With Biotech enabled, use the Gene Collection to browse genes by group and open individual entries to see their effects. Open an ability entry to check its available information, such as where it comes from, what it can target, and how long its cooldown lasts.
+[/list]
+
+[b]Compatibility[/b]
+[list]
+[*]Supports RimWorld 1.7 and requires Harmony. Enable Biotech to browse genes and xenotypes.
+[*]With Combat Extended enabled, check weapon penetration and follow links between standard ammunition and compatible weapons.
+[*]With Vanilla Psycasts Expanded enabled, look up psycast paths, prerequisites, costs, and linked psytrainers.
+[*]With RimHUD enabled, the inspection shortcut is available for supported characters. RimWiki loads after RimHUD.
+[*]Incompatible with WikiRim (Continued). Enable one of the two mods at a time.
+[/list]
+
+[b]Credits[/b]
+Thanks to Mlie for maintaining WikiRim (Continued), Neronix17 for creating WikiRim, and Fluffy for creating HelpTab. RimWiki uses the same MIT License as the WikiRim (Continued) source repository.
+[url=https://github.com/1264600905/RimWiki]RimWiki source code[/url].
+
+------
+
+[h1][b]RimWiki (边缘百科)[/b][/h1]
+
+[b]简介[/b]
+游玩时点开底栏的「百科」，就能查阅原版和当前启用模组中的内容。想知道一座建筑要用多少材料、一件物品在哪做，或一项研究能解锁什么，点开条目就能沿着关联内容继续查。
+
+[b]支持八种界面语言[/b]
+简体中文、繁体中文、英语、法语、德语、韩语、俄语和西班牙语。
+
+[h2][b]功能[/b][/h2]
+
+[b]浏览百科目录[/b]
+[list]
+[*]左栏有搜索框，也能展开物品、建筑、制作、科研、地形和单位等分类。点选条目后，右栏会显示它的来源和详情。带有 [b]i[/b] 按钮的页面，点击右上角的按钮即可打开原版信息卡。
+[*]右栏里的关联条目可以直接点开。比如先查一张工作台能做什么，再点开配方看材料和产物。想回到刚才的页面，用顶部的前进、后退按钮。常查的条目可以加入「收藏」。
+[*]可以输入名称、全拼或拼音首字母，在顶部的「来源」里筛选指定模组，或者切换到近战武器、远程武器、衣物或基因视图。
+[*]在地图上选中有百科条目的物品、建筑或角色，点检查面板里信息按钮旁的书本图标，就能直接打开对应条目。
+[/list]
+
+[img]图片展示：左侧分类目录、右侧工作台详情中的配方链接和信息卡按钮[/img]
+
+[b]查研究、放置建筑、安排制作[/b]
+[list]
+[*]可以在「科研」分类里搜索项目，也可以从想解锁的物品点进关联研究。研究页列出前置项目、所需蓝图以及解锁的建筑或配方。条件满足时，就能在页面里开始研究。
+[*]在建筑页查看建造所需材料。当前地图允许建造时，点「放置建筑」即可返回地图，选定蓝图的位置。
+[*]在配方页查看所需材料和可用的工作台。配方已解锁且当前地图上有可用的工作台时，点击「添加制作单」，就会添加制作单并跳到对应工作台。
+[/list]
+
+[img]图片展示：配方所需材料、前置研究和添加制作单按钮[/img]
+
+[b]预览装备，查阅基因和能力[/b]
+[list]
+[*]制作装备前，可以在支持的条目里切换材质或品质。衣物的保暖与防护、武器的伤害与攻击用时等属性会随预览更新。
+[*]启用 Biotech 后，可以在「基因总览」里按分组浏览基因，点开条目查看具体影响。打开能力条目时，可以查看已收录的能力来源、目标范围或冷却时间等信息。
+[/list]
+
+[b]兼容性与前置[/b]
+[list]
+[*]支持 RimWorld 1.7，需要 Harmony。基因和人种条目在启用 Biotech 后显示。
+[*]启用 Combat Extended 后，可查看武器穿深，并在武器的默认弹药与使用该弹药的武器条目之间跳转。
+[*]启用 Vanilla Psycasts Expanded 后，可查看灵能路径、前置条件和施放消耗，也可跳转到关联的心灵训练器。
+[*]启用 RimHUD 后，符合条件的角色检查面板会显示百科快捷按钮。边缘百科排在 RimHUD 之后加载。
+[*]与 WikiRim (Continued) 不兼容，请择一启用。
+[/list]
+
+[b]致谢[/b]
+感谢 Mlie 维护 WikiRim (Continued)，感谢 Neronix17 创作 WikiRim，也感谢 Fluffy 创作 HelpTab。边缘百科采用与 WikiRim (Continued) 源码仓库相同的 MIT 许可证。
+[url=https://github.com/1264600905/RimWiki]边缘百科源码[/url]。
+  </description>
+</ModMetaData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWiki_CEStandardAmmo>표준 탄약</RimWiki_CEStandardAmmo>
+  <RimWiki_CEAmmoWeapons>호환 무기 ({0})</RimWiki_CEAmmoWeapons>
+  <RimWiki_CEAllAmmoWeapons>모든 무기 보기</RimWiki_CEAllAmmoWeapons>
+  <RimWiki_CESearchWeapons>무기 이름 검색</RimWiki_CESearchWeapons>
+  <RimWiki_CEBaseArmor>막대는 기본 방어력 사용: {0}</RimWiki_CEBaseArmor>
+  <RimWiki_CERangedSharp>원거리 예리 관통</RimWiki_CERangedSharp>
+  <RimWiki_CERangedBlunt>원거리 둔기 관통</RimWiki_CERangedBlunt>
+  <RimWiki_CEMeleeSharp>근접 예리 관통</RimWiki_CEMeleeSharp>
+  <RimWiki_CEMeleeBlunt>근접 둔기 관통</RimWiki_CEMeleeBlunt>
+</LanguageData>

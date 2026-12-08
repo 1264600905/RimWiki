@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BuildingHelpDatabase>백과사전 데이터베이스 만드는 중</BuildingHelpDatabase>
+  <NoHelpDefs>백과사전 정보를 찾지 못함</NoHelpDefs>
+  <JumpToTopic>해당 항목으로 이동하려면 클릭</JumpToTopic>
+  <RimWiki_StorageOther>기타</RimWiki_StorageOther>
+  <RimWiki_ViewAll>모든 콘텐츠</RimWiki_ViewAll>
+  <RimWiki_ViewApparel>의류</RimWiki_ViewApparel>
+  <RimWiki_ViewGenes>유전자</RimWiki_ViewGenes>
+  <RimWiki_ExpandAll>모두 펼치기</RimWiki_ExpandAll>
+  <RimWiki_CollapseAll>모두 접기</RimWiki_CollapseAll>
+  <RimWiki_HealthEstimate>예상 체력</RimWiki_HealthEstimate>
+  <RimWiki_ToggleFavorite>즐겨찾기 전환: {0}</RimWiki_ToggleFavorite>
+  <RimWiki_DragProgressRow>드래그하여 정렬: {0}</RimWiki_DragProgressRow>
+  <RimWiki_Core>기본 게임</RimWiki_Core>
+  <RimWiki_Sentient>지성체</RimWiki_Sentient>
+  <RimWiki_CopyDefInfoFormat>이름: {0}\nDefName: {1}\nDefType: {2}\n모드: {3}</RimWiki_CopyDefInfoFormat>
+  <RimWiki_AllowsBuilding>{0} 건설 가능</RimWiki_AllowsBuilding>
+  <RimWiki_AllowsCrafting>{0} 제작 가능</RimWiki_AllowsCrafting>
+  <RimWiki_AllowsSowing>{1}에서 {0} 재배 가능</RimWiki_AllowsSowing>
+  <RimWiki_Title>RimWiki</RimWiki_Title>
+  <RimWiki_ContentTab>콘텐츠</RimWiki_ContentTab>
+  <RimWiki_ResearchTab>연구</RimWiki_ResearchTab>
+  <RimWiki_ModFilter>출처</RimWiki_ModFilter>
+  <RimWiki_ViewMeleeWeapons>근접 무기</RimWiki_ViewMeleeWeapons>
+  <RimWiki_ViewRangedWeapons>원거리 무기</RimWiki_ViewRangedWeapons>
+  <RimWiki_StorageTurrets>포탑</RimWiki_StorageTurrets>
+  <RimWiki_StorageTurretGuns>포탑 무기</RimWiki_StorageTurretGuns>
+  <RimWiki_OtherUnits>기타 유닛</RimWiki_OtherUnits>
+  <RimWiki_Entities>개체</RimWiki_Entities>
+  <RimWiki_SelectedMods>모드 {0}/{1}</RimWiki_SelectedMods>
+  <RimWiki_ModFilterTitle>콘텐츠 출처</RimWiki_ModFilterTitle>
+  <RimWiki_SelectAll>모두 선택</RimWiki_SelectAll>
+  <RimWiki_ClearAll>선택 해제</RimWiki_ClearAll>
+  <RimWiki_OnlyUnlocked>연구 완료만</RimWiki_OnlyUnlocked>
+  <RimWiki_ResearchUnlocked>연구 완료</RimWiki_ResearchUnlocked>
+  <RimWiki_ResearchLocked>연구 필요</RimWiki_ResearchLocked>
+  <RimWiki_ResearchMissing>미완료 연구: {0}</RimWiki_ResearchMissing>
+  <RimWiki_AddResearch>연구 시작</RimWiki_AddResearch>
+  <RimWiki_TechprintRequirement>적용한 기술 설계도: {0}/{1}</RimWiki_TechprintRequirement>
+  <RimWiki_TechprintRequirementUnknown>기술 설계도 필요 ×{0}</RimWiki_TechprintRequirementUnknown>
+  <RimWiki_TechprintLinkTitle>연결 설계도</RimWiki_TechprintLinkTitle>
+  <RimWiki_TechprintLinkResearch>연구 프로젝트</RimWiki_TechprintLinkResearch>
+  <RimWiki_TechprintLinkTechprint>연구 설계도</RimWiki_TechprintLinkTechprint>
+  <RimWiki_SourceMod>출처 모드: {0}</RimWiki_SourceMod>
+  <RimWiki_CopyDefInfo>이름, DefName, DefType 및 출처 모드 복사</RimWiki_CopyDefInfo>
+  <RimWiki_DefInfoCopied>이름, DefName, DefType 및 출처 모드 복사됨</RimWiki_DefInfoCopied>
+  <RimWiki_OtherItems>기타 아이템</RimWiki_OtherItems>
+  <RimWiki_AverageRangedDps>원거리 DPS</RimWiki_AverageRangedDps>
+  <RimWiki_AverageMeleeDps>근접 DPS</RimWiki_AverageMeleeDps>
+  <RimWiki_DpsAtRange>{0} (최적 사거리 {1})</RimWiki_DpsAtRange>
+  <RimWiki_DrugEffects>약물 효과</RimWiki_DrugEffects>
+  <RimWiki_Severity>심각도</RimWiki_Severity>
+  <RimWiki_IngredientRequirements>필요 재료</RimWiki_IngredientRequirements>
+  <RimWiki_MaterialPreview>재료</RimWiki_MaterialPreview>
+  <RimWiki_Material>재료: {0}</RimWiki_Material>
+  <RimWiki_DefaultMaterial>기본 재료</RimWiki_DefaultMaterial>
+  <RimWiki_Quality>품질: {0}</RimWiki_Quality>
+  <RimWiki_PreviewStats>능력치 미리보기</RimWiki_PreviewStats>
+  <RimWiki_FoodMood>기분</RimWiki_FoodMood>
+  <RimWiki_ComfortTemperature>쾌적 온도</RimWiki_ComfortTemperature>
+  <RimWiki_GrowableTemperature>성장 범위(외부)</RimWiki_GrowableTemperature>
+  <RimWiki_OptimalTemperature>최적 범위(내부)</RimWiki_OptimalTemperature>
+  <RimWiki_Genes>유전자</RimWiki_Genes>
+  <RimWiki_RaceGenes>제노타입 유전자</RimWiki_RaceGenes>
+  <RimWiki_ArchiteGenes>아키트 유전자</RimWiki_ArchiteGenes>
+  <RimWiki_NormalGenes>일반 유전자</RimWiki_NormalGenes>
+  <RimWiki_GeneCollection>유전자 모음</RimWiki_GeneCollection>
+  <RimWiki_GeneCollectionDescription>선택한 콘텐츠 출처의 모든 유전자를 그룹별로 표시합니다. 유전자를 클릭하면 설명과 효과를 볼 수 있습니다.</RimWiki_GeneCollectionDescription>
+  <RimWiki_GeneComplexity>복잡도</RimWiki_GeneComplexity>
+  <RimWiki_GeneMetabolism>대사 효율</RimWiki_GeneMetabolism>
+  <RimWiki_Traits>특성</RimWiki_Traits>
+  <RimWiki_Skills>능력</RimWiki_Skills>
+  <RimWiki_SkillAbilities>능력 (AbilityDef)</RimWiki_SkillAbilities>
+  <RimWiki_ActionAbilities>행동 능력</RimWiki_ActionAbilities>
+  <RimWiki_ActionDetails>행동 세부 정보</RimWiki_ActionDetails>
+  <RimWiki_ActionType>행동 유형</RimWiki_ActionType>
+  <RimWiki_ActionRequiresLineOfSight>시야 필요</RimWiki_ActionRequiresLineOfSight>
+  <RimWiki_ActionSpawn>생성되는 물체</RimWiki_ActionSpawn>
+  <RimWiki_ActionCharges>최대 사용 횟수</RimWiki_ActionCharges>
+  <RimWiki_ActionDestroyOnEmpty>소진 시 파괴</RimWiki_ActionDestroyOnEmpty>
+  <RimWiki_ActionCurrentCharges>남은 횟수 {0}/{1}</RimWiki_ActionCurrentCharges>
+  <RimWiki_ActionRemaining>남은 횟수</RimWiki_ActionRemaining>
+  <RimWiki_ActionUseRules>사용 규칙</RimWiki_ActionUseRules>
+  <RimWiki_ActionAmmo>충전 재료</RimWiki_ActionAmmo>
+  <RimWiki_ActionPerUse>사용당 소모량</RimWiki_ActionPerUse>
+  <RimWiki_ActionRefill>충전 시 소모량</RimWiki_ActionRefill>
+  <RimWiki_ActionReloadTime>기본 충전 시간</RimWiki_ActionReloadTime>
+  <RimWiki_ActionAutoReplenish>대기 후 충전</RimWiki_ActionAutoReplenish>
+  <RimWiki_ActionBurstInterval>연사 간격</RimWiki_ActionBurstInterval>
+  <RimWiki_ActionManualOnly>수동 전용</RimWiki_ActionManualOnly>
+  <RimWiki_ActionDeployment>배치</RimWiki_ActionDeployment>
+  <RimWiki_ActionNearWearer>착용자 주변</RimWiki_ActionNearWearer>
+  <RimWiki_ActionBrainDamageChance>뇌 손상 확률</RimWiki_ActionBrainDamageChance>
+  <RimWiki_ActionSource>출처 장비</RimWiki_ActionSource>
+  <RimWiki_ActionJump>도약</RimWiki_ActionJump>
+  <RimWiki_ActionShield>방패 전개</RimWiki_ActionShield>
+  <RimWiki_ActionTargetEffect>대상 효과</RimWiki_ActionTargetEffect>
+  <RimWiki_ActionProjectile>투사체 발사</RimWiki_ActionProjectile>
+  <RimWiki_ActionGeneric>특수 행동</RimWiki_ActionGeneric>
+  <RimWiki_ActionUnnamed>행동 {0} (항목 {1})</RimWiki_ActionUnnamed>
+  <RimWiki_ActionSpawnNamed>{0} 생성</RimWiki_ActionSpawnNamed>
+  <RimWiki_GenderedLabels>성별에 따른 명칭</RimWiki_GenderedLabels>
+  <RimWiki_Abilities>능력</RimWiki_Abilities>
+  <RimWiki_AbilitySources>관련 출처</RimWiki_AbilitySources>
+  <RimWiki_NavigateBack>뒤로 (최근 20페이지까지)</RimWiki_NavigateBack>
+  <RimWiki_NavigateForward>앞으로</RimWiki_NavigateForward>
+  <RimWiki_PageFavorites>즐겨찾기</RimWiki_PageFavorites>
+  <RimWiki_TogglePageFavorite>즐겨찾기 전환: {0}</RimWiki_TogglePageFavorite>
+  <RimWiki_AbilitySourceWeapons>무기</RimWiki_AbilitySourceWeapons>
+  <RimWiki_AbilitySourceApparel>의류</RimWiki_AbilitySourceApparel>
+  <RimWiki_AbilitySourcePawnKinds>캐릭터 유형</RimWiki_AbilitySourcePawnKinds>
+  <RimWiki_AbilitySourceGenes>유전자</RimWiki_AbilitySourceGenes>
+  <RimWiki_AbilitySourceNeurotrainers>신경 훈련기</RimWiki_AbilitySourceNeurotrainers>
+  <RimWiki_TraitExample>예시: {0}</RimWiki_TraitExample>
+  <RimWiki_UncategorizedGenes>미분류</RimWiki_UncategorizedGenes>
+  <RimWiki_PainOffset>통증 보정</RimWiki_PainOffset>
+  <RimWiki_PainFactor>통증 배율</RimWiki_PainFactor>
+  <RimWiki_HungerRate>허기 증가 배율</RimWiki_HungerRate>
+  <RimWiki_EnabledNeeds>활성화된 욕구</RimWiki_EnabledNeeds>
+  <RimWiki_DisabledNeeds>비활성화된 욕구</RimWiki_DisabledNeeds>
+  <RimWiki_ForcedMentalState>강제 정신 상태</RimWiki_ForcedMentalState>
+  <RimWiki_Place>건물 배치</RimWiki_Place>
+  <RimWiki_AddProductionBill>생산 작업 추가</RimWiki_AddProductionBill>
+  <RimWiki_ProductionBillAdded>{1}에 {0} 추가됨</RimWiki_ProductionBillAdded>
+  <RimWiki_Addiction>중독</RimWiki_Addiction>
+  <RimWiki_ImplantParts>이식 부위</RimWiki_ImplantParts>
+  <RimWiki_CombatPower>전투력</RimWiki_CombatPower>
+  <RimWiki_AbilityRequirements>조건 및 비용</RimWiki_AbilityRequirements>
+  <RimWiki_AbilityCasting>시전 및 대상</RimWiki_AbilityCasting>
+  <RimWiki_AbilityCooldowns>재사용 대기 및 충전</RimWiki_AbilityCooldowns>
+  <RimWiki_AbilityEffects>효과</RimWiki_AbilityEffects>
+  <RimWiki_PsycastPath>초능력 경로</RimWiki_PsycastPath>
+  <RimWiki_PsycastLevel>필요 레벨</RimWiki_PsycastLevel>
+  <RimWiki_PsycastPrerequisite>선행 초능력</RimWiki_PsycastPrerequisite>
+  <RimWiki_RequiredTrait>필요 특성</RimWiki_RequiredTrait>
+  <RimWiki_TargetThing>물체</RimWiki_TargetThing>
+  <RimWiki_TargetPawn>캐릭터</RimWiki_TargetPawn>
+  <RimWiki_TargetHumanlike>인간형</RimWiki_TargetHumanlike>
+  <RimWiki_RandomTarget>무작위 대상</RimWiki_RandomTarget>
+  <RimWiki_TargetCount>대상 수</RimWiki_TargetCount>
+  <RimWiki_EffectPower>기본 효과 위력</RimWiki_EffectPower>
+  <RimWiki_AbilityEffectIndex>효과 {0}</RimWiki_AbilityEffectIndex>
+  <RimWiki_RequiredPsylink>정신 연결 레벨</RimWiki_RequiredPsylink>
+  <RimWiki_RequiredMeme>필요 밈</RimWiki_RequiredMeme>
+  <RimWiki_CasterRequirement>시전 조건</RimWiki_CasterRequirement>
+  <RimWiki_CapableOfViolence>폭력 가능</RimWiki_CapableOfViolence>
+  <RimWiki_PsyfocusCost>정신집중 소모량</RimWiki_PsyfocusCost>
+  <RimWiki_NeuralHeat>신경 열</RimWiki_NeuralHeat>
+  <RimWiki_CastTime>시전 시간</RimWiki_CastTime>
+  <RimWiki_Range>사거리</RimWiki_Range>
+  <RimWiki_MinRange>최소 사거리</RimWiki_MinRange>
+  <RimWiki_Targets>대상</RimWiki_Targets>
+  <RimWiki_LineOfSight>시야 필요</RimWiki_LineOfSight>
+  <RimWiki_NoTarget>대상 불필요</RimWiki_NoTarget>
+  <RimWiki_WorldCell>세계 지도 타일</RimWiki_WorldCell>
+  <RimWiki_TargetMechs>메카노이드</RimWiki_TargetMechs>
+  <RimWiki_TargetEntities>개체</RimWiki_TargetEntities>
+  <RimWiki_TargetSubhumans>아인간</RimWiki_TargetSubhumans>
+  <RimWiki_TargetBuildings>건물</RimWiki_TargetBuildings>
+  <RimWiki_TargetItems>아이템</RimWiki_TargetItems>
+  <RimWiki_TargetPlants>식물</RimWiki_TargetPlants>
+  <RimWiki_TargetCorpses>시체</RimWiki_TargetCorpses>
+  <RimWiki_TargetFires>화재</RimWiki_TargetFires>
+  <RimWiki_TargetRestrictions>대상 제한</RimWiki_TargetRestrictions>
+  <RimWiki_OnlyPsychicSensitive>정신 감응 대상만</RimWiki_OnlyPsychicSensitive>
+  <RimWiki_OnlyDowned>쓰러진 대상만</RimWiki_OnlyDowned>
+  <RimWiki_NoDowned>쓰러진 대상 제외</RimWiki_NoDowned>
+  <RimWiki_OnlyColonists>정착민만</RimWiki_OnlyColonists>
+  <RimWiki_OnlyPrisoners>정착지 수감자만</RimWiki_OnlyPrisoners>
+  <RimWiki_ColonistsPrisoners>정착민 또는 수감자</RimWiki_ColonistsPrisoners>
+  <RimWiki_ColonistsPrisonersSlaves>정착민/수감자/노예</RimWiki_ColonistsPrisonersSlaves>
+  <RimWiki_OnlyControlled>조종 가능한 캐릭터만</RimWiki_OnlyControlled>
+  <RimWiki_OnlyFlammable>가연성 대상만</RimWiki_OnlyFlammable>
+  <RimWiki_OnlyDamaged>손상된 대상만</RimWiki_OnlyDamaged>
+  <RimWiki_OnlyRepairableMechs>수리 가능 메카만</RimWiki_OnlyRepairableMechs>
+  <RimWiki_OnlyDoors>문만</RimWiki_OnlyDoors>
+  <RimWiki_NoDoors>문 제외</RimWiki_NoDoors>
+  <RimWiki_OnlyCorpses>시체만</RimWiki_OnlyCorpses>
+  <RimWiki_NoHostiles>적대 세력 제외</RimWiki_NoHostiles>
+  <RimWiki_SameIdeology>같은 이념</RimWiki_SameIdeology>
+  <RimWiki_OnlyAnima>아니마 나무만</RimWiki_OnlyAnima>
+  <RimWiki_NoBloodfeeders>흡혈종 제외</RimWiki_NoBloodfeeders>
+  <RimWiki_CustomTargetRule>추가 대상 규칙</RimWiki_CustomTargetRule>
+  <RimWiki_AoeRadius>효과 반경</RimWiki_AoeRadius>
+  <RimWiki_BaseDuration>기본 지속 시간</RimWiki_BaseDuration>
+  <RimWiki_BaseValues>기본 수치</RimWiki_BaseValues>
+  <RimWiki_BaseValuesHint>최종 수치는 시전자, 대상 또는 무작위 범위에 따라 달라질 수 있습니다.</RimWiki_BaseValuesHint>
+  <RimWiki_Cooldown>재사용 대기 시간</RimWiki_Cooldown>
+  <RimWiki_WeaponTiming>준비 / 재사용 대기</RimWiki_WeaponTiming>
+  <RimWiki_DefaultModeTimingTip>기본 사격 모드\n준비 시간(왼쪽) {0}\n재사용 대기(오른쪽) {1}</RimWiki_DefaultModeTimingTip>
+  <RimWiki_WeaponTimingUnknown>알 수 없음</RimWiki_WeaponTimingUnknown>
+  <RimWiki_CooldownRule>재사용 대기 규칙</RimWiki_CooldownRule>
+  <RimWiki_ExternalCooldown>외부 로직으로 처리</RimWiki_ExternalCooldown>
+  <RimWiki_SharedCooldown>공유 재사용 대기 그룹</RimWiki_SharedCooldown>
+  <RimWiki_CooldownPerCharge>충전당 재사용 대기</RimWiki_CooldownPerCharge>
+  <RimWiki_CooldownAfterCharges>소진 후 대기</RimWiki_CooldownAfterCharges>
+  <RimWiki_Charges>충전 횟수</RimWiki_Charges>
+  <RimWiki_Effect>효과 정보</RimWiki_Effect>
+  <RimWiki_EffectRestrictions>효과 제한</RimWiki_EffectRestrictions>
+  <RimWiki_ExcludesMechs>메카노이드에 효과 없음</RimWiki_ExcludesMechs>
+  <RimWiki_ExcludesBosses>보스에게 효과 없음</RimWiki_ExcludesBosses>
+  <RimWiki_EffectRules>효과 규칙</RimWiki_EffectRules>
+  <RimWiki_PsychicEffect>정신 효과</RimWiki_PsychicEffect>
+  <RimWiki_EffectDuration>효과 지속 시간</RimWiki_EffectDuration>
+  <RimWiki_DurationMultiplier>대상 지속 시간 능력치</RimWiki_DurationMultiplier>
+  <RimWiki_GivesHediff>건강 상태 부여</RimWiki_GivesHediff>
+  <RimWiki_SelectedTarget>선택한 대상</RimWiki_SelectedTarget>
+  <RimWiki_EffectLocation>영향받는 신체 부위</RimWiki_EffectLocation>
+  <RimWiki_Brain>뇌</RimWiki_Brain>
+  <RimWiki_IgnoreSelf>시전자 제외</RimWiki_IgnoreSelf>
+  <RimWiki_ReplaceExisting>기존 상태 대체</RimWiki_ReplaceExisting>
+  <RimWiki_EffectDescription>효과 설명</RimWiki_EffectDescription>
+  <RimWiki_HediffStage>상태 단계</RimWiki_HediffStage>
+  <RimWiki_SeverityDependent>기본 수치는 심각도나 다른 능력치 배율에 따라 변합니다.</RimWiki_SeverityDependent>
+  <RimWiki_DamageType>피해 유형</RimWiki_DamageType>
+  <RimWiki_ExplosionDamage>폭발 피해</RimWiki_ExplosionDamage>
+  <RimWiki_ExplosionRadius>폭발 반경</RimWiki_ExplosionRadius>
+  <RimWiki_DamageFalloff>거리별 피해 감소</RimWiki_DamageFalloff>
+  <RimWiki_FireChance>화재 발생 확률</RimWiki_FireChance>
+  <RimWiki_Projectile>투사체</RimWiki_Projectile>
+  <RimWiki_BaseDamage>기본 피해</RimWiki_BaseDamage>
+  <RimWiki_ExtraDamage>추가 피해</RimWiki_ExtraDamage>
+  <RimWiki_Spawn>생성</RimWiki_Spawn>
+  <RimWiki_MentalState>정신 상태 부여</RimWiki_MentalState>
+  <RimWiki_MechMentalState>메카노이드 정신 상태</RimWiki_MechMentalState>
+  <RimWiki_RandomHediff>무작위 건강 상태</RimWiki_RandomHediff>
+  <RimWiki_Prerequisites>선행 연구</RimWiki_Prerequisites>
+  <RimWiki_ResearchRoute>대체 해금 경로 {0} (나열된 모든 연구 필요)</RimWiki_ResearchRoute>
+  <RimWiki_HiddenPrerequisite>숨겨진 선행 조건</RimWiki_HiddenPrerequisite>
+  <RimWiki_Completed>완료</RimWiki_Completed>
+  <RimWiki_NotCompleted>미완료</RimWiki_NotCompleted>
+  <RimWiki_StatusUnknown>상태 확인 불가</RimWiki_StatusUnknown>
+  <RimWiki_ContextDependent>시전자나 대상에 따라 다름</RimWiki_ContextDependent>
+  <RimWiki_ProgressRatio>현재 수치: 기본 최대치의 {0}%.</RimWiki_ProgressRatio>
+  <RimWiki_ProgressTubeBadge>X{0}</RimWiki_ProgressTubeBadge>
+  <RimWiki_ProgressOverflowHint>X{0} 사용, 전체 눈금은 기본 최대치의 {1}%. 각 칸은 이전 전체 눈금과 같습니다: X1=100%, X2=500%, X3=2500%, X4=12500%, X5=62500%. 표시는 X5까지이며 초과값은 막대가 가득 찬 채 실제 숫자를 유지합니다. 이전 눈금의 색상은 아래에 유지됩니다. 음수는 빨간색으로 표시됩니다.</RimWiki_ProgressOverflowHint>
+  <RimWiki_OpenSelectedThing>RimWiki에서 이 아이템 보기</RimWiki_OpenSelectedThing>
+  <RimWiki_CurrentWeaponTraits>현재 무기 특성</RimWiki_CurrentWeaponTraits>
+  <RimWiki_NoCurrentWeaponTraits>이 무기에는 현재 특성이 없습니다.</RimWiki_NoCurrentWeaponTraits>
+  <RimWiki_AllWeaponTraits>가능한 모든 무기 특성</RimWiki_AllWeaponTraits>
+  <RimWiki_WeaponTraitsTextOnly>아래 특성은 설명 전용이며 위키의 초당 피해, 능력치 및 막대에 반영되지 않습니다. 한 무기에 모두 적용되는 것은 아닙니다.</RimWiki_WeaponTraitsTextOnly>
+  <RimWiki_ThingUnavailable>원본 아이템이 더 이상 존재하지 않습니다. 일반 위키 항목으로 돌아갑니다.</RimWiki_ThingUnavailable>
+  <RimWiki_MaterialLabel>재료</RimWiki_MaterialLabel>
+  <RimWiki_QualityLabel>품질</RimWiki_QualityLabel>
+  <MaxAmountOfHits>검색 한도 도달 (200)</MaxAmountOfHits>
+  <type>유형</type>
+  <range>사거리</range>
+  <power>위력</power>
+  <minRange>최소 사거리</minRange>
+  <warmupTime>준비 시간</warmupTime>
+  <cooldownTime>재사용 대기</cooldownTime>
+  <burstShotCount>연사 횟수</burstShotCount>
+  <ticksBetweenBurstShots>연사 간격(틱)</ticksBetweenBurstShots>
+  <armorPenetration>방어구 관통력</armorPenetration>
+  <forcedMissRadius>강제 빗나감 반경</forcedMissRadius>
+  <defaultProjectile>기본 투사체</defaultProjectile>
+  <projectileDamage>투사체 피해</projectileDamage>
+  <projectileStoppingPower>저지력</projectileStoppingPower>
+  <projectileExplosionRadius>폭발 반경</projectileExplosionRadius>
+</LanguageData>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWiki_CEStandardAmmo>Munition standard</RimWiki_CEStandardAmmo>
+  <RimWiki_CEAmmoWeapons>Armes compatibles ({0})</RimWiki_CEAmmoWeapons>
+  <RimWiki_CEAllAmmoWeapons>Voir toutes les armes</RimWiki_CEAllAmmoWeapons>
+  <RimWiki_CESearchWeapons>Rechercher des noms d'armes</RimWiki_CESearchWeapons>
+  <RimWiki_CEBaseArmor>La barre utilise l'armure de base : {0}</RimWiki_CEBaseArmor>
+  <RimWiki_CERangedSharp>Pénétr. tranchante (dist.)</RimWiki_CERangedSharp>
+  <RimWiki_CERangedBlunt>Pénétr. contondante (dist.)</RimWiki_CERangedBlunt>
+  <RimWiki_CEMeleeSharp>Pénétr. tranchante (mêlée)</RimWiki_CEMeleeSharp>
+  <RimWiki_CEMeleeBlunt>Pénétr. contondante (mêlée)</RimWiki_CEMeleeBlunt>
+</LanguageData>

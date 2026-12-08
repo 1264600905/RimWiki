@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimWiki_CEStandardAmmo>Standardmunition</RimWiki_CEStandardAmmo>
+  <RimWiki_CEAmmoWeapons>Kompatible Waffen ({0})</RimWiki_CEAmmoWeapons>
+  <RimWiki_CEAllAmmoWeapons>Alle Waffen anzeigen</RimWiki_CEAllAmmoWeapons>
+  <RimWiki_CESearchWeapons>Waffennamen suchen</RimWiki_CESearchWeapons>
+  <RimWiki_CEBaseArmor>Balken zeigt Basisrüstung: {0}</RimWiki_CEBaseArmor>
+  <RimWiki_CERangedSharp>Fernk. Durchdr. (scharf)</RimWiki_CERangedSharp>
+  <RimWiki_CERangedBlunt>Fernk. Durchdr. (stumpf)</RimWiki_CERangedBlunt>
+  <RimWiki_CEMeleeSharp>Nahk. Durchdr. (scharf)</RimWiki_CEMeleeSharp>
+  <RimWiki_CEMeleeBlunt>Nahk. Durchdr. (stumpf)</RimWiki_CEMeleeBlunt>
+</LanguageData>
