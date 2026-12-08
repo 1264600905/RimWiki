@@ -2,7 +2,6 @@
 <ModMetaData>
   <name>边缘百科</name>
   <author>白金trigger, Mlie, Neronix17</author>
-  <url>https://github.com/1264600905/RimWiki</url>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -67,7 +66,6 @@ English, Simplified Chinese, Traditional Chinese, French, German, Korean, Russia
 
 [b]Credits[/b]
 Thanks to Mlie for maintaining WikiRim (Continued), Neronix17 for creating WikiRim, and Fluffy for creating HelpTab. RimWiki uses the same MIT License as the WikiRim (Continued) source repository.
-[url=https://github.com/1264600905/RimWiki]RimWiki source code[/url].
 
 ------
 
@@ -117,6 +115,5 @@ Thanks to Mlie for maintaining WikiRim (Continued), Neronix17 for creating WikiR
 
 [b]致谢[/b]
 感谢 Mlie 维护 WikiRim (Continued)，感谢 Neronix17 创作 WikiRim，也感谢 Fluffy 创作 HelpTab。边缘百科采用与 WikiRim (Continued) 源码仓库相同的 MIT 许可证。
-[url=https://github.com/1264600905/RimWiki]边缘百科源码[/url]。
   </description>
 </ModMetaData>

@@ -49,10 +49,8 @@ Thank you to Mlie for maintaining WikiRim (Continued), to Neronix17 for creating
 
 RimWiki is maintained by trigger and released under the MIT License, the same license as the WikiRim (Continued) source repository.
 [list]
-[*][url=https://github.com/1264600905/RimWiki]RimWiki source code and issue tracker[/url]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2198532017]Mlie's WikiRim (Continued) on Steam Workshop[/url] · [url=https://github.com/emipa606/WikiRim]Upstream source[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2198532017]Mlie's WikiRim (Continued) on Steam Workshop[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1834856478]Neronix17's original WikiRim Workshop link[/url]
-[*][url=https://github.com/notfood/RimWorld-HelpTab]HelpTab A17 source archive and original credits[/url]
 [/list]
 
 ------
@@ -108,8 +106,6 @@ RimWiki is maintained by trigger and released under the MIT License, the same li
 
 边缘百科由白金trigger维护，采用与 WikiRim (Continued) 源码仓库相同的 MIT 许可证。
 [list]
-[*][url=https://github.com/1264600905/RimWiki]边缘百科源码与问题反馈[/url]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2198532017]Mlie 维护的 WikiRim (Continued) 工坊页[/url] · [url=https://github.com/emipa606/WikiRim]上游源码[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2198532017]Mlie 维护的 WikiRim (Continued) 工坊页[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1834856478]Neronix17 的 WikiRim 原始工坊链接[/url]
-[*][url=https://github.com/notfood/RimWorld-HelpTab]HelpTab A17 源码存档及原始致谢[/url]
 [/list]

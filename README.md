@@ -4,7 +4,7 @@ RimWorld 1.7 的游戏内百科。可查阅已启用模组中的物品、建筑�
 
 支持简体中文、繁体中文、英语、法语、德语、韩语、俄语和西班牙语八种界面语言。
 
-边缘百科由白金trigger维护，采用与上游源码相同的 MIT 许可证。感谢 Mlie 维护 WikiRim (Continued)，感谢 Neronix17 创作 WikiRim、Fluffy 创作 HelpTab，以及 Skyarkhangel 和 NotFood 更新早期 HelpTab 版本。 [本项目仓库](https://github.com/1264600905/RimWiki) · [工坊介绍](创意工坊介绍.txt) · [本项目许可证](LICENSE) · [上游许可证](LICENSE-WikiRim.md)
+边缘百科由白金trigger维护，采用与上游源码相同的 MIT 许可证。感谢 Mlie 维护 WikiRim (Continued)，感谢 Neronix17 创作 WikiRim、Fluffy 创作 HelpTab，以及 Skyarkhangel 和 NotFood 更新早期 HelpTab 版本。 [工坊介绍](创意工坊介绍.txt) · [本项目许可证](LICENSE) · [上游许可证](LICENSE-WikiRim.md)
 
 ## 环境要求
 
